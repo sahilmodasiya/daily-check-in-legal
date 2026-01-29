@@ -68,8 +68,8 @@ We may update this privacy policy from time to time. Any changes will be reflect
 
 If you have questions about this privacy policy, please reach out through our feedback form in the app's Settings.
 
-**Dharma Digital**
+**Dharma Services**
 
 ---
 
-© 2026 Dharma Digital. All rights reserved.
+© 2026 Dharma Services. All rights reserved.
